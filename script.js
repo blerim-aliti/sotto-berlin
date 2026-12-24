@@ -23,5 +23,5 @@ dateInput.min = localToday;
 document.querySelector(".booking-form").addEventListener("submit", (event) => {
   event.preventDefault();
   const status = document.querySelector(".form-status");
-  status.textContent = "Thank you — this demo request is ready to be connected to Sotto’s booking system.";
+  status.textContent = "This booking form is a preview and is not connected yet. Please contact the restaurant directly to reserve.";
 });
